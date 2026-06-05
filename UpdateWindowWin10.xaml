@@ -1,0 +1,35 @@
+<base:UpdateWindowBase x:Class="SlackOff.UpdateWindowWin10"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:base="clr-namespace:SlackOff"
+        WindowState="Maximized" WindowStyle="None"
+        Topmost="True" ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        FontFamily="Segoe UI">
+    <Grid Background="#003366">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock x:Name="StatusText" Text="正在配置更新"
+                       FontSize="26" Foreground="White" FontWeight="Normal"
+                       HorizontalAlignment="Center" Margin="0,0,0,6"/>
+
+            <TextBlock x:Name="RestartText" Text="正在重新启动..."
+                       FontSize="26" Foreground="White" FontWeight="Normal"
+                       HorizontalAlignment="Center" Margin="0,0,0,6" Visibility="Collapsed"/>
+
+            <Canvas x:Name="DotsCanvas" Width="80" Height="80"
+                    HorizontalAlignment="Center" Margin="0,0,0,8"/>
+
+            <TextBlock x:Name="PercentText" Text="已完成 0%"
+                       FontSize="15" Foreground="#CCFFFFFF"
+                       HorizontalAlignment="Center" Margin="0,0,0,6"/>
+
+            <TextBlock x:Name="Footer" Text="请不要关闭计算机"
+                       FontSize="15" Foreground="#CCFFFFFF"
+                       HorizontalAlignment="Center"/>
+        </StackPanel>
+
+        <!--<TextBlock Text="Ctrl + Shift + F12  退出" FontSize="12" Foreground="#30FFFFFF"
+                   VerticalAlignment="Bottom" HorizontalAlignment="Right"
+                   Margin="0,0,18,12" IsHitTestVisible="False"/>-->
+    </Grid>
+</base:UpdateWindowBase>
